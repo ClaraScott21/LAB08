@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Book Manager</h1>
+
+    <div class="card">
+        <form action="/books/add" method="POST" class="add-form">
+            <input type="text" name="bookName" placeholder="Enter book name..." required>
+            <button type="submit" class="btn primary">Add Book</button>
+        </form>
+    </div>
+
+    <div class="search-box">
+        <input id="search-input" placeholder="Search book...">
+        <button onclick="searchBooks()" class="btn">Search</button>
+        <button onclick="loadBooks()" class="btn secondary">Show All</button>
+    </div>
+
+    <div id="book-list" class="book-grid"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
